@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+wheels/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Project data — raw PUF zips, extracted txt files, and the SQLite DB are local artifacts
+data/raw/
+data/extracted/
+data/cms_puf.db
+data/cms_puf.db-shm
+data/cms_puf.db-wal
+data/ingest.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
